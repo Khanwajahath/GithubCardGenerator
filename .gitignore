@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+static/cards/*.html
+!static/cards/.gitkeep
+.DS_Store
+node_modules/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/

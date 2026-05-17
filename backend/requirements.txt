@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+google-adk
+mcp[cli]
+mcp[fastmcp]
+requests
+google-generativeai
+python-dotenv
